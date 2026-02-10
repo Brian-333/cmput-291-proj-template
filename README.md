@@ -1,4 +1,4 @@
-# CMPUT 291 Project 2 - Fall 2025  
+# CMPUT 291 Project 1 - Winter 2026  
 Group member names and ccids (2-3 members)  
   ccid1, name1  
   ccid2, name2  
